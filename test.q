@@ -1,4 +1,4 @@
-src: use `cosalib
+\l src/init.q
 
 // Simple test runner
 assert: {[msg; expr; expected]
@@ -12,26 +12,26 @@ assert: {[msg; expr; expected]
 results: ();
 
 // Test gcd
-results,: assert["gcd of 54 and 24 is 6"; src.gcd[54; 24]; 6];
-results,: assert["gcd of 17 and 13 is 1"; src.gcd[17; 13]; 1];
+results,: assert["gcd of 54 and 24 is 6"; gcd[54; 24]; 6];
+results,: assert["gcd of 17 and 13 is 1"; gcd[17; 13]; 1];
 
 // Test lcm
-results,: assert["lcm of 4 and 6 is 12"; src.lcm[4; 6]; 12];
-results,: assert["lcm of 21 and 6 is 42"; src.lcm[21; 6]; 42];
+results,: assert["lcm of 4 and 6 is 12"; lcm[4; 6]; 12];
+results,: assert["lcm of 21 and 6 is 42"; lcm[21; 6]; 42];
 
 // Test isPrime
-results,: assert["isPrime 2 is true"; src.isPrime[2]; 1b];
-results,: assert["isPrime 17 is true"; src.isPrime[17]; 1b];
-results,: assert["isPrime 15 is false"; src.isPrime[15]; 0b];
-results,: assert["isPrime 1 is false"; src.isPrime[1]; 0b];
+results,: assert["isPrime 2 is true"; isPrime[2]; 1b];
+results,: assert["isPrime 17 is true"; isPrime[17]; 1b];
+results,: assert["isPrime 15 is false"; isPrime[15]; 0b];
+results,: assert["isPrime 1 is false"; isPrime[1]; 0b];
 
 // Test fact
-results,: assert["fact 5 is 120"; src.fact[5]; 120];
-results,: assert["fact 0 is 1"; src.fact[0]; 1];
+results,: assert["fact 5 is 120"; fact[5]; 120];
+results,: assert["fact 0 is 1"; fact[0]; 1];
 
 // Test fib
-results,: assert["fib 5 is 0 1 1 2 3"; src.fib[5]; 0 1 1 2 3];
-results,: assert["fib 1 is 0"; src.fib[1]; enlist 0];
+results,: assert["fib 5 is 0 1 1 2 3"; fib[5]; 0 1 1 2 3];
+results,: assert["fib 1 is 0"; fib[1]; enlist 0];
 
 // Final evaluation
 -1 "";
