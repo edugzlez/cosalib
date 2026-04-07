@@ -1,0 +1,15 @@
+[project]
+name = "cosalib"
+version = "0.1.0"
+
+[build]
+entry = "src/init.q"
+include = ["src/**/*.q"]
+exclude = []
+
+[scripts]
+test = "test.q"
+
+[dependencies]
+
+[dev-dependencies]
